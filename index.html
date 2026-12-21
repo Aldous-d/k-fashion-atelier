@@ -3,77 +3,72 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>K-Fashion Atelier — Landing Page</title>
+  <title>K-Fashion Atelier</title>
   <link rel="stylesheet" href="style.css" />
 </head>
 <body>
-  <header class="navbar">
-    <div class="brand">K-Fashion Atelier</div>
+  <header class="site-header">
+    <a href="#home" class="brand">K-FASHION ATELIER</a>
     <nav class="nav-links">
-      <a href="#promo">Promo</a>
-      <a href="#banner">Banner</a>
-      <a href="#about">About</a>
+      <a href="#home">HOME</a>
+      <a href="#shop">SHOP</a>
+      <a href="#about-us">ABOUT US</a>
     </nav>
   </header>
 
-  <main class="container">
-    <section id="promo" class="card promo">
-      <p class="eyebrow">Featured Campaign</p>
-      <h1>Korean Aesthetic. Filipino Heart.</h1>
-      <p>Curated everyday pieces across Casual, Chic, Formal, and Dress silhouettes.</p>
-      <a class="cta-btn" href="#about">Shop Now</a>
+  <main id="home">
+    <!-- Full-width Banner -->
+    <section class="hero-banner" aria-label="Featured Banner">
+      <img
+        src="assets/banner-preview.png"
+        alt="K-Fashion Atelier Banner"
+        class="banner-img"
+      />
     </section>
 
-    <section id="banner" class="card banner-section">
-      <div class="section-head">
-        <h2>Interactive Banner</h2>
-        <span class="tag">Preview Mode</span>
+    <!-- SHOP / COLLECTIONS -->
+    <section id="shop" class="page-section">
+      <h2>SHOP BY CATEGORY</h2>
+      <div class="cards">
+        <article class="card">
+          <h3>CASUAL</h3>
+          <p>Relaxed knits, shirts, and everyday street layers.</p>
+        </article>
+        <article class="card">
+          <h3>CHIC</h3>
+          <p>Minimalist silhouettes with clean, modern accents.</p>
+        </article>
+        <article class="card">
+          <h3>FORMAL</h3>
+          <p>Tailored blazers and trousers for sharp, polished looks.</p>
+        </article>
+        <article class="card">
+          <h3>DRESS</h3>
+          <p>Effortless pieces curated for day-to-night styling.</p>
+        </article>
       </div>
-
-      <!-- Temporary PNG preview while waiting for Adobe Animate HTML5 Canvas export -->
-      <div class="banner-frame">
-        <img
-          src="assets/banner-preview.png"
-          alt="K-Fashion Atelier Interactive Banner Preview"
-          class="banner-preview"
-        />
-      </div>
-
-      <!-- Kapag dumating na ang Animate export, i-uncomment ito at i-adjust ang src/size:
-      <iframe
-        src="banner/banner.html"
-        title="K-Fashion Atelier Interactive Banner"
-        class="banner-iframe"
-        loading="lazy">
-      </iframe>
-      -->
     </section>
 
-    <section id="about" class="card collections">
-      <h2>Collections</h2>
-      <div class="grid-4">
-        <div class="tile">
-          <h3>Casual</h3>
-          <p>Relaxed knits, clean layers, and easy daily staples.</p>
-        </div>
-        <div class="tile">
-          <h3>Chic</h3>
-          <p>Structured tops and pleats with understated polish.</p>
-        </div>
-        <div class="tile">
-          <h3>Formal</h3>
-          <p>Tailored sets and neutral suiting for sharp days.</p>
-        </div>
-        <div class="tile">
-          <h3>Dress</h3>
-          <p>Statement silhouettes balanced for events and nights out.</p>
-        </div>
-      </div>
+    <!-- ABOUT US -->
+    <section id="about-us" class="page-section">
+      <h2>ABOUT US</h2>
+      <p>
+        K-Fashion Atelier brings contemporary Korean aesthetics together with Filipino sensibility—curated for effortless, everyday style.
+      </p>
     </section>
   </main>
 
-  <footer class="footer">
-    <p>K-Fashion Atelier &middot; Academic Web &amp; Animation Project</p>
+  <footer class="site-footer">
+    <p>&copy; 2026 K-Fashion Atelier. All rights reserved.</p>
   </footer>
+
+  <script>
+    window.addEventListener("message", (event) => {
+      if (event.data && event.data.type === "SCROLL_TO" && event.data.target) {
+        const el = document.querySelector(event.data.target);
+        if (el) el.scrollIntoView({ behavior: "smooth" });
+      }
+    });
+  </script>
 </body>
 </html>
