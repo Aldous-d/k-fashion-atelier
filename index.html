@@ -11,7 +11,7 @@
     <a href="#home" class="brand">K-FASHION ATELIER</a>
     <nav class="nav-links">
       <a href="#home">HOME</a>
-      <a href="#shop">SHOP</a>
+      <a href="shop.html">SHOP</a>
       <a href="#about-us">ABOUT US</a>
     </nav>
   </header>
@@ -19,33 +19,46 @@
   <main id="home">
     <!-- Full-width Banner -->
     <section class="hero-banner" aria-label="Featured Banner">
-      <img
-        src="assets/banner-preview.png"
-        alt="K-Fashion Atelier Banner"
-        class="banner-img"
-      />
+      <video
+        autoplay
+        muted
+        loop
+        playsinline
+        disablepictureinpicture
+        controlslist="nodownload noremoteplayback noplaybackrate"
+        class="banner-video"
+      >
+        <source src="assets/banner.mp4" type="video/mp4" />
+      </video>
+
+      <!-- Invisible clickable hotspot sa ibabaw ng SHOP NOW -->
+      <a
+        href="shop.html"
+        class="shop-now-hotspot"
+        aria-label="Shop Now"
+      ></a>
     </section>
 
     <!-- SHOP / COLLECTIONS -->
     <section id="shop" class="page-section">
       <h2>SHOP BY CATEGORY</h2>
       <div class="cards">
-        <article class="card">
+        <a href="shop.html#casual" class="card">
           <h3>CASUAL</h3>
           <p>Relaxed knits, shirts, and everyday street layers.</p>
-        </article>
-        <article class="card">
+        </a>
+        <a href="shop.html#chic" class="card">
           <h3>CHIC</h3>
           <p>Minimalist silhouettes with clean, modern accents.</p>
-        </article>
-        <article class="card">
+        </a>
+        <a href="shop.html#formal" class="card">
           <h3>FORMAL</h3>
           <p>Tailored blazers and trousers for sharp, polished looks.</p>
-        </article>
-        <article class="card">
+        </a>
+        <a href="shop.html#dress" class="card">
           <h3>DRESS</h3>
           <p>Effortless pieces curated for day-to-night styling.</p>
-        </article>
+        </a>
       </div>
     </section>
 
@@ -69,6 +82,18 @@
         if (el) el.scrollIntoView({ behavior: "smooth" });
       }
     });
+
+    // LOCK PROBLEM fix: I-disable ang Picture-in-Picture sa banner video
+    const heroVideo = document.querySelector(".banner-video");
+    if (heroVideo) {
+      heroVideo.disablePictureInPicture = true;
+      heroVideo.addEventListener("enterpictureinpicture", (e) => {
+        e.preventDefault();
+        if (document.pictureInPictureElement) {
+          document.exitPictureInPicture().catch(() => {});
+        }
+      });
+    }
   </script>
 </body>
 </html>

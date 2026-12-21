@@ -1,0 +1,484 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Shop — K-Fashion Atelier</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body class="shop-body">
+  <header class="site-header">
+    <a class="brand" href="index.html">K-FASHION ATELIER</a>
+    <nav class="nav-links">
+      <a href="index.html">HOME</a>
+      <a href="shop.html" aria-current="page">SHOP</a>
+      <a href="index.html#about-us">ABOUT US</a>
+      <button type="button" id="open-cart-btn" class="cart-nav-btn">
+        CART (<span id="cart-count">0</span>)
+      </button>
+    </nav>
+  </header>
+
+  <main class="shop-wrapper">
+    <div class="shop-intro">
+      <div class="shop-intro-row">
+        <img
+          src="assets/K-FASHION_LOGO.png"
+          alt="K-Fashion Atelier Logo"
+          class="shop-logo"
+        />
+        <div>
+          <h1 id="category-title">All Products</h1>
+          <p id="category-desc">
+            Curated minimalist Korean streetwear pieces designed for effortless everyday styling.
+          </p>
+        </div>
+      </div>
+    </div>
+
+    <div class="shop-layout">
+      <!-- Left Sidebar -->
+      <aside class="shop-sidebar">
+        <p class="sidebar-label">Browse by</p>
+        <ul class="browse-list">
+          <li><a href="#all" data-filter="all" class="active">All Products</a></li>
+          <li><a href="#casual" data-filter="casual">Casual</a></li>
+          <li><a href="#chic" data-filter="chic">Chic</a></li>
+          <li><a href="#formal" data-filter="formal">Formal</a></li>
+          <li><a href="#dress" data-filter="dress">Dress</a></li>
+        </ul>
+      </aside>
+
+      <!-- Right Content: Count + Grid -->
+      <section class="shop-content">
+        <div class="shop-toolbar">
+          <span id="product-count">16 products</span>
+          <span class="sort-label">Sort by: Recommended</span>
+        </div>
+
+        <div class="product-grid-minimal" id="product-grid">
+          <!-- CASUAL (4) -->
+          <article class="item-card" data-category="casual" data-price="1290">
+            <div class="item-thumb hover-swap">
+              <img src="assets/Boxy%20Waffle%20Knit%20Polo.jpeg" alt="Boxy Waffle Knit Polo" class="img-front" />
+              <img src="assets/Boxy%20Waffle%20Knit%20Polo_1.jpeg" alt="Boxy Waffle Knit Polo detail" class="img-zoom" />
+            </div>
+            <h3>Boxy Waffle Knit Polo</h3>
+            <p class="item-meta">Casual · ₱1,290</p>
+          </article>
+          <article class="item-card" data-category="casual" data-price="1490">
+            <div class="item-thumb hover-swap">
+              <img src="assets/Wide-Leg%20Cotton%20Chino.jpeg" alt="Wide-Leg Cotton Chino" class="img-front" />
+              <img src="assets/Wide-Leg%20Cotton%20Chino_1.jpeg" alt="Wide-Leg Cotton Chino detail" class="img-zoom" />
+            </div>
+            <h3>Wide-Leg Cotton Chino</h3>
+            <p class="item-meta">Casual · ₱1,490</p>
+          </article>
+          <article class="item-card" data-category="casual" data-price="990">
+            <div class="item-thumb hover-swap">
+              <img src="assets/Boxy%20Ribbed%20Tee.jpeg" alt="Boxy Ribbed Tee" class="img-front" />
+              <img src="assets/Boxy%20Ribbed%20Tee_1.jpeg" alt="Boxy Ribbed Tee detail" class="img-zoom" />
+            </div>
+            <h3>Boxy Ribbed Tee</h3>
+            <p class="item-meta">Casual · ₱990</p>
+          </article>
+          <article class="item-card" data-category="casual" data-price="1490">
+            <div class="item-thumb hover-swap">
+              <img src="assets/Relaxed%20Parachute%20Cargo.jpeg" alt="Relaxed Parachute Cargo" class="img-front" />
+              <img src="assets/Relaxed%20Parachute%20Cargo_1.jpeg" alt="Relaxed Parachute Cargo detail" class="img-zoom" />
+            </div>
+            <h3>Relaxed Parachute Cargo</h3>
+            <p class="item-meta">Casual · ₱1,490</p>
+          </article>
+
+          <!-- CHIC (4) -->
+          <article class="item-card" data-category="chic" data-price="1590">
+            <div class="item-thumb hover-swap">
+              <img src="assets/Wool%20Knit%20Cardigan.jpeg" alt="Wool Knit Cardigan" class="img-front" />
+              <img src="assets/Wool%20Knit%20Cardigan_1.jpeg" alt="Wool Knit Cardigan detail" class="img-zoom" />
+            </div>
+            <h3>Wool Knit Cardigan</h3>
+            <p class="item-meta">Chic · ₱1,590</p>
+          </article>
+          <article class="item-card" data-category="chic" data-price="1590">
+            <div class="item-thumb hover-swap">
+              <img src="assets/Straight%20Linen%20Trousers.jpeg" alt="Straight Linen Trousers" class="img-front" />
+              <img src="assets/Straight%20Linen%20Trousers_1.jpeg" alt="Straight Linen Trousers detail" class="img-zoom" />
+            </div>
+            <h3>Straight Linen Trousers</h3>
+            <p class="item-meta">Chic · ₱1,590</p>
+          </article>
+          <article class="item-card" data-category="chic" data-price="1590">
+            <div class="item-thumb hover-swap">
+              <img src="assets/Cropped%20Ribbed%20Cardigan.jpeg" alt="Cropped Ribbed Cardigan" class="img-front" />
+              <img src="assets/Cropped%20Ribbed%20Cardigan_1.jpeg" alt="Cropped Ribbed Cardigan detail" class="img-zoom" />
+            </div>
+            <h3>Cropped Ribbed Cardigan</h3>
+            <p class="item-meta">Chic · ₱1,590</p>
+          </article>
+          <article class="item-card" data-category="chic" data-price="1190">
+            <div class="item-thumb hover-swap">
+              <img src="assets/Pleated%20Tennis%20Mini%20Skirt.jpeg" alt="Pleated Tennis Mini Skirt" class="img-front" />
+              <img src="assets/Pleated%20Tennis%20Mini%20Skirt_1.jpeg" alt="Pleated Tennis Mini Skirt detail" class="img-zoom" />
+            </div>
+            <h3>Pleated Tennis Mini Skirt</h3>
+            <p class="item-meta">Chic · ₱1,190</p>
+          </article>
+
+          <!-- FORMAL (4) -->
+          <article class="item-card" data-category="formal" data-price="2490">
+            <div class="item-thumb hover-swap">
+              <img src="assets/Oversized%20Linen%20Blazer.jpeg" alt="Oversized Linen Blazer" class="img-front" />
+              <img src="assets/Oversized%20Linen%20Blazer_1.jpeg" alt="Oversized Linen Blazer detail" class="img-zoom" />
+            </div>
+            <h3>Oversized Linen Blazer</h3>
+            <p class="item-meta">Formal · ₱2,490</p>
+          </article>
+          <article class="item-card" data-category="formal" data-price="1690">
+            <div class="item-thumb hover-swap">
+              <img src="assets/Single-Pleat%20Tailored%20Slacks.jpeg" alt="Single-Pleat Tailored Slacks" class="img-front" />
+              <img src="assets/Single-Pleat%20Tailored%20Slacks_1.jpeg" alt="Single-Pleat Tailored Slacks detail" class="img-zoom" />
+            </div>
+            <h3>Single-Pleat Tailored Slacks</h3>
+            <p class="item-meta">Formal · ₱1,690</p>
+          </article>
+          <article class="item-card" data-category="formal" data-price="2390">
+            <div class="item-thumb hover-swap">
+              <img src="assets/Structured%20Belted%20Blazer.jpeg" alt="Structured Belted Blazer" class="img-front" />
+              <img src="assets/Structured%20Belted%20Blazer_1.jpeg" alt="Structured Belted Blazer detail" class="img-zoom" />
+            </div>
+            <h3>Structured Belted Blazer</h3>
+            <p class="item-meta">Formal · ₱2,390</p>
+          </article>
+          <article class="item-card" data-category="formal" data-price="1790">
+            <div class="item-thumb hover-swap">
+              <img src="assets/High-Waist%20Wide%20Trousers.jpeg" alt="High-Waist Wide Trousers" class="img-front" />
+              <img src="assets/High-Waist%20Wide%20Trousers_1.jpeg" alt="High-Waist Wide Trousers detail" class="img-zoom" />
+            </div>
+            <h3>High-Waist Wide Trousers</h3>
+            <p class="item-meta">Formal · ₱1,790</p>
+          </article>
+
+          <!-- DRESS (4) -->
+          <article class="item-card" data-category="dress" data-price="2190">
+            <div class="item-thumb hover-swap">
+              <img src="assets/Minimalist%20Overshirt.jpeg" alt="Minimalist Overshirt" class="img-front" />
+              <img src="assets/Minimalist%20Overshirt_1.jpeg" alt="Minimalist Overshirt detail" class="img-zoom" />
+            </div>
+            <h3>Minimalist Overshirt</h3>
+            <p class="item-meta">Dress · ₱2,190</p>
+          </article>
+          <article class="item-card" data-category="dress" data-price="1690">
+            <div class="item-thumb hover-swap">
+              <img src="assets/Longline%20Tunic%20Shirt.jpeg" alt="Longline Tunic Shirt" class="img-front" />
+              <img src="assets/Longline%20Tunic%20Shirt_1.jpeg" alt="Longline Tunic Shirt detail" class="img-zoom" />
+            </div>
+            <h3>Longline Tunic Shirt</h3>
+            <p class="item-meta">Dress · ₱1,690</p>
+          </article>
+          <article class="item-card" data-category="dress" data-price="1890">
+            <div class="item-thumb hover-swap">
+              <img src="assets/Minimalist%20Column%20Midi.jpeg" alt="Minimalist Column Midi" class="img-front" />
+              <img src="assets/Minimalist%20Column%20Midi_1.jpeg" alt="Minimalist Column Midi detail" class="img-zoom" />
+            </div>
+            <h3>Minimalist Column Midi</h3>
+            <p class="item-meta">Dress · ₱1,890</p>
+          </article>
+          <article class="item-card" data-category="dress" data-price="1790">
+            <div class="item-thumb hover-swap">
+              <img src="assets/Asymmetric%20Knit%20Mini%20Dress.jpeg" alt="Asymmetric Knit Mini Dress" class="img-front" />
+              <img src="assets/Asymmetric%20Knit%20Mini%20Dress_1.jpeg" alt="Asymmetric Knit Mini Dress detail" class="img-zoom" />
+            </div>
+            <h3>Asymmetric Knit Mini Dress</h3>
+            <p class="item-meta">Dress · ₱1,790</p>
+          </article>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <p>&copy; 2026 K-Fashion Atelier. All rights reserved.</p>
+  </footer>
+
+  <!-- Product Detail Modal (Wix-inspired, no Product/Shipping/Refund accordions) -->
+  <div id="product-modal" class="modal-overlay" hidden>
+    <div class="modal-card" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+      <button type="button" id="close-modal-btn" class="close-btn" aria-label="Close">&times;</button>
+
+      <div class="modal-gallery">
+        <img id="modal-img-front" src="" alt="Product front view" />
+        <img id="modal-img-zoom" src="" alt="Product detail view" />
+      </div>
+
+      <div class="modal-details">
+        <h2 id="modal-title">Product Name</h2>
+        <p id="modal-price" class="modal-price">₱0</p>
+
+        <div class="qty-group">
+          <label for="modal-qty">Quantity</label>
+          <div class="qty-control">
+            <button type="button" id="qty-minus" aria-label="Decrease quantity">−</button>
+            <input type="text" id="modal-qty" value="1" readonly />
+            <button type="button" id="qty-plus" aria-label="Increase quantity">+</button>
+          </div>
+        </div>
+
+        <button type="button" id="add-to-cart-btn" class="btn-outline">Add to Cart</button>
+        <button type="button" id="buy-now-btn" class="btn-solid">Buy Now</button>
+
+        <p id="modal-desc" class="modal-desc">
+          Minimalist Korean streetwear piece crafted for clean, everyday styling.
+        </p>
+      </div>
+    </div>
+  </div>
+
+  <!-- Slide-out Cart Drawer (Shopee-style summary) -->
+  <div id="cart-overlay" class="cart-overlay" hidden>
+    <aside class="cart-drawer" aria-label="Shopping Cart">
+      <div class="cart-header">
+        <h2>Cart (<span id="cart-drawer-count">0</span>)</h2>
+        <button type="button" id="close-cart-btn" class="close-btn" aria-label="Close cart">&times;</button>
+      </div>
+
+      <div id="cart-items" class="cart-items">
+        <p class="cart-empty">Your cart is empty.</p>
+      </div>
+
+      <div class="cart-footer">
+        <div class="cart-subtotal-row">
+          <span>Subtotal</span>
+          <strong id="cart-subtotal">₱0</strong>
+        </div>
+        <button type="button" id="checkout-btn" class="btn-solid">Check Out</button>
+      </div>
+    </aside>
+  </div>
+
+  <script>
+    const categoryInfo = {
+      all: {
+        title: "All Products",
+        desc: "Curated minimalist Korean streetwear pieces designed for effortless everyday styling."
+      },
+      casual: {
+        title: "Casual",
+        desc: "Relaxed knits, shirts, and everyday street layers."
+      },
+      chic: {
+        title: "Chic",
+        desc: "Minimalist silhouettes with clean, modern accents."
+      },
+      formal: {
+        title: "Formal",
+        desc: "Tailored blazers and trousers for sharp, polished looks."
+      },
+      dress: {
+        title: "Dress",
+        desc: "Effortless pieces curated for day-to-night styling."
+      }
+    };
+
+    const links = document.querySelectorAll(".browse-list a");
+    const cards = document.querySelectorAll(".item-card");
+    const titleEl = document.getElementById("category-title");
+    const descEl = document.getElementById("category-desc");
+    const countEl = document.getElementById("product-count");
+
+    function applyFilter(rawCategory) {
+      const cat = categoryInfo[rawCategory] ? rawCategory : "all";
+      let visibleCount = 0;
+
+      cards.forEach((card) => {
+        const match = cat === "all" || card.dataset.category === cat;
+        card.style.display = match ? "block" : "none";
+        if (match) visibleCount++;
+      });
+
+      titleEl.textContent = categoryInfo[cat].title;
+      descEl.textContent = categoryInfo[cat].desc;
+      countEl.textContent = `${visibleCount} ${visibleCount === 1 ? "product" : "products"}`;
+
+      links.forEach((link) => {
+        link.classList.toggle("active", link.dataset.filter === cat);
+      });
+    }
+
+    function getHashCategory() {
+      return window.location.hash.replace("#", "").toLowerCase() || "all";
+    }
+
+    window.addEventListener("DOMContentLoaded", () => applyFilter(getHashCategory()));
+    window.addEventListener("hashchange", () => applyFilter(getHashCategory()));
+
+    // Auto-redirect sa Home kapag ni-refresh ang shop.html
+    const navEntries = performance.getEntriesByType("navigation");
+    if (navEntries.length > 0 && navEntries[0].type === "reload") {
+      window.location.replace("index.html");
+    }
+
+    /* ===== PRODUCT MODAL & CART LOGIC ===== */
+    let cart = JSON.parse(localStorage.getItem("kfa_cart") || "[]");
+    let currentProduct = null;
+
+    const modal = document.getElementById("product-modal");
+    const modalTitle = document.getElementById("modal-title");
+    const modalPrice = document.getElementById("modal-price");
+    const modalImgFront = document.getElementById("modal-img-front");
+    const modalImgZoom = document.getElementById("modal-img-zoom");
+    const modalQty = document.getElementById("modal-qty");
+    const modalDesc = document.getElementById("modal-desc");
+
+    const cartOverlay = document.getElementById("cart-overlay");
+    const cartItemsEl = document.getElementById("cart-items");
+    const cartCountEl = document.getElementById("cart-count");
+    const cartDrawerCountEl = document.getElementById("cart-drawer-count");
+    const cartSubtotalEl = document.getElementById("cart-subtotal");
+
+    const formatPHP = (num) => "₱" + Number(num).toLocaleString("en-PH");
+
+    function saveCart() {
+      localStorage.setItem("kfa_cart", JSON.stringify(cart));
+      renderCart();
+    }
+
+    function renderCart() {
+      const totalQty = cart.reduce((sum, item) => sum + item.qty, 0);
+      const subtotal = cart.reduce((sum, item) => sum + item.price * item.qty, 0);
+
+      cartCountEl.textContent = totalQty;
+      cartDrawerCountEl.textContent = totalQty;
+      cartSubtotalEl.textContent = formatPHP(subtotal);
+
+      if (cart.length === 0) {
+        cartItemsEl.innerHTML = `<p class="cart-empty">Your cart is empty.</p>`;
+        return;
+      }
+
+      cartItemsEl.innerHTML = cart
+        .map(
+          (item, idx) => `
+          <div class="cart-item">
+            <img src="${item.img}" alt="${item.name}" />
+            <div class="cart-item-info">
+              <h4>${item.name}</h4>
+              <p class="cart-item-price">${formatPHP(item.price)}</p>
+              <div class="cart-item-actions">
+                <div class="qty-control mini">
+                  <button type="button" onclick="updateCartQty(${idx}, -1)">−</button>
+                  <span>${item.qty}</span>
+                  <button type="button" onclick="updateCartQty(${idx}, 1)">+</button>
+                </div>
+                <button type="button" class="remove-item-btn" onclick="removeCartItem(${idx})">Remove</button>
+              </div>
+            </div>
+          </div>
+        `
+        )
+        .join("");
+    }
+
+    window.updateCartQty = function (idx, delta) {
+      cart[idx].qty += delta;
+      if (cart[idx].qty <= 0) cart.splice(idx, 1);
+      saveCart();
+    };
+
+    window.removeCartItem = function (idx) {
+      cart.splice(idx, 1);
+      saveCart();
+    };
+
+    function openProductModal(card) {
+      const name = card.querySelector("h3").textContent;
+      const price = Number(card.dataset.price);
+      const imgFront = card.querySelector(".img-front").src;
+      const imgZoom = card.querySelector(".img-zoom").src;
+      const cat = card.dataset.category;
+
+      currentProduct = { name, price, img: imgFront };
+      modalTitle.textContent = name;
+      modalPrice.textContent = formatPHP(price);
+      modalImgFront.src = imgFront;
+      modalImgZoom.src = imgZoom;
+      modalQty.value = "1";
+      modalDesc.textContent = categoryInfo[cat]?.desc || "Curated minimalist Korean piece.";
+      modal.hidden = false;
+      document.body.style.overflow = "hidden";
+    }
+
+    function closeProductModal() {
+      modal.hidden = true;
+      document.body.style.overflow = "";
+    }
+
+    function openCart() {
+      cartOverlay.hidden = false;
+      document.body.style.overflow = "hidden";
+    }
+
+    function closeCart() {
+      cartOverlay.hidden = true;
+      document.body.style.overflow = "";
+    }
+
+    function addCurrentToCart() {
+      if (!currentProduct) return;
+      const qty = Number(modalQty.value) || 1;
+      const existing = cart.find((item) => item.name === currentProduct.name);
+      if (existing) {
+        existing.qty += qty;
+      } else {
+        cart.push({ ...currentProduct, qty });
+      }
+      saveCart();
+    }
+
+    cards.forEach((card) => {
+      card.addEventListener("click", () => openProductModal(card));
+    });
+
+    document.getElementById("close-modal-btn").addEventListener("click", closeProductModal);
+    modal.addEventListener("click", (e) => {
+      if (e.target === modal) closeProductModal();
+    });
+
+    document.getElementById("qty-minus").addEventListener("click", () => {
+      const val = Number(modalQty.value);
+      if (val > 1) modalQty.value = val - 1;
+    });
+    document.getElementById("qty-plus").addEventListener("click", () => {
+      modalQty.value = Number(modalQty.value) + 1;
+    });
+
+    document.getElementById("add-to-cart-btn").addEventListener("click", () => {
+      addCurrentToCart();
+      closeProductModal();
+      openCart();
+    });
+
+    document.getElementById("buy-now-btn").addEventListener("click", () => {
+      addCurrentToCart();
+      closeProductModal();
+      openCart();
+    });
+
+    document.getElementById("open-cart-btn").addEventListener("click", openCart);
+    document.getElementById("close-cart-btn").addEventListener("click", closeCart);
+    cartOverlay.addEventListener("click", (e) => {
+      if (e.target === cartOverlay) closeCart();
+    });
+
+    document.getElementById("checkout-btn").addEventListener("click", () => {
+      if (cart.length === 0) return;
+      alert("Thank you for ordering at K-Fashion Atelier! (Demo checkout complete)");
+      cart = [];
+      saveCart();
+      closeCart();
+    });
+
+    renderCart();
+  </script>
+</body>
+</html>
