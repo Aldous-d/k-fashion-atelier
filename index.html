@@ -31,7 +31,7 @@
         <source src="assets/banner.mp4" type="video/mp4" />
       </video>
 
-      <!-- Invisible clickable hotspot sa ibabaw ng SHOP NOW -->
+      <!-- Invisible clickable hotspot sa ibabaw ng SHOP NOW (sa laptop lang active, iwas accidental tap sa CP) -->
       <a
         href="shop.html"
         class="shop-now-hotspot"
@@ -76,6 +76,20 @@
   </footer>
 
   <script>
+    // 1. Device & touch detector (mobile / tablet / desktop)
+    function applyDeviceFlags() {
+      const isTouch = window.matchMedia("(pointer: coarse)").matches || navigator.maxTouchPoints > 0;
+      const width = window.innerWidth;
+      const device = width <= 768 ? "mobile" : width <= 1024 ? "tablet" : "desktop";
+
+      document.documentElement.dataset.device = device;
+      document.documentElement.classList.toggle("is-touch", isTouch);
+    }
+
+    applyDeviceFlags();
+    window.addEventListener("resize", applyDeviceFlags, { passive: true });
+
+    // 2. Smooth scroll listener
     window.addEventListener("message", (event) => {
       if (event.data && event.data.type === "SCROLL_TO" && event.data.target) {
         const el = document.querySelector(event.data.target);
@@ -83,7 +97,7 @@
       }
     });
 
-    // LOCK PROBLEM fix: I-disable ang Picture-in-Picture sa banner video
+    // 3. I-disable ang Picture-in-Picture sa banner video
     const heroVideo = document.querySelector(".banner-video");
     if (heroVideo) {
       heroVideo.disablePictureInPicture = true;
@@ -91,6 +105,23 @@
         e.preventDefault();
         if (document.pictureInPictureElement) {
           document.exitPictureInPicture().catch(() => {});
+        }
+      });
+    }
+
+    // 4. Iwas accidental redirect sa CP kapag nag-s-scroll sa ibabaw ng banner
+    const hotspot = document.querySelector(".shop-now-hotspot");
+    if (hotspot) {
+      let touchStartY = 0;
+      hotspot.addEventListener("touchstart", (e) => {
+        touchStartY = e.touches[0].clientY;
+      }, { passive: true });
+
+      hotspot.addEventListener("touchend", (e) => {
+        const touchEndY = e.changedTouches[0].clientY;
+        // Kung gumalaw ng higit 10px (nag-scroll lang), i-cancel ang click
+        if (Math.abs(touchEndY - touchStartY) > 10) {
+          e.preventDefault();
         }
       });
     }
