@@ -43,21 +43,29 @@
     <section id="shop" class="page-section">
       <h2>SHOP BY CATEGORY</h2>
       <div class="cards">
-        <a href="shop.html#casual" class="card">
-          <h3>CASUAL</h3>
-          <p>Relaxed knits, shirts, and everyday street layers.</p>
+        <a href="shop.html#casual" class="card" data-bg="assets/CASUAL_block.jpeg">
+          <div class="card-content">
+            <h3>CASUAL</h3>
+            <p>Relaxed knits, shirts, and everyday street layers.</p>
+          </div>
         </a>
-        <a href="shop.html#chic" class="card">
-          <h3>CHIC</h3>
-          <p>Minimalist silhouettes with clean, modern accents.</p>
+        <a href="shop.html#chic" class="card" data-bg="assets/CHIC_block.jpeg">
+          <div class="card-content">
+            <h3>CHIC</h3>
+            <p>Minimalist silhouettes with clean, modern accents.</p>
+          </div>
         </a>
-        <a href="shop.html#formal" class="card">
-          <h3>FORMAL</h3>
-          <p>Tailored blazers and trousers for sharp, polished looks.</p>
+        <a href="shop.html#formal" class="card" data-bg="assets/FORMAL_block.jpeg">
+          <div class="card-content">
+            <h3>FORMAL</h3>
+            <p>Tailored blazers and trousers for sharp, polished looks.</p>
+          </div>
         </a>
-        <a href="shop.html#dress" class="card">
-          <h3>DRESS</h3>
-          <p>Effortless pieces curated for day-to-night styling.</p>
+        <a href="shop.html#dress" class="card" data-bg="assets/DRESS_block.jpeg">
+          <div class="card-content">
+            <h3>DRESS</h3>
+            <p>Effortless pieces curated for day-to-night styling.</p>
+          </div>
         </a>
       </div>
     </section>
@@ -125,6 +133,22 @@
         }
       });
     }
+
+    // 5. Category block background images + framing
+    const cardFraming = {
+      "assets/CASUAL_block.jpeg": "center 22%",
+      "assets/CHIC_block.jpeg": "center 20%",
+      "assets/FORMAL_block.jpeg": "center 25%",
+      "assets/DRESS_block.jpeg": "center 30%",
+    };
+
+    document.querySelectorAll(".cards .card[data-bg]").forEach((card) => {
+      const rawPath = card.dataset.bg;
+      const bgPath = encodeURI(rawPath);
+      const pos = cardFraming[rawPath] || "center";
+      card.style.backgroundPosition = pos;
+      card.style.backgroundImage = `linear-gradient(to top, rgba(24, 19, 15, 0.72), rgba(24, 19, 15, 0.08) 55%), url("${bgPath}")`;
+    });
   </script>
 </body>
 </html>
